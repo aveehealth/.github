@@ -11,6 +11,7 @@ application code.
 |---|---|
 | `profile/README.md` | The organization profile page shown at [github.com/aveehealth](https://github.com/aveehealth). |
 | `profile/assets/banner-{light,dark}.svg` | Theme-aware banner. Embeds the official logo paths from the website's `avee-logo.svg`. |
+| `profile/assets/panda-storefront.jpg` | Mascot photo shown under the banner. Downscaled to 1000px JPEG to keep the page light. |
 
 ## Editing the profile
 

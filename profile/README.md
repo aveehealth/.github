@@ -14,6 +14,10 @@
 [![Careers](https://img.shields.io/badge/We_are_hiring-002139?style=for-the-badge&logo=github&logoColor=white)](https://avee.health/careers)
 [![British Columbia](https://img.shields.io/badge/British_Columbia-Canada-1AB9E9?style=for-the-badge)](https://avee.health)
 
+<br>
+
+<img alt="Avee's panda mascot sitting in front of the Avee clinic in Burnaby, BC" src="https://raw.githubusercontent.com/aveehealth/.github/main/profile/assets/panda-storefront.jpg" width="520">
+
 </div>
 
 ---
